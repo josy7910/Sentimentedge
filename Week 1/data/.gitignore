@@ -1,7 +1,14 @@
 venv/
-data/
 __pycache__/
 *.pyc
 *.pyo
 config.py
 .env
+Week 1/data/
+Week 2/data/
+Week 1/analysis/__pycache__/
+Week 2/analysis/__pycache__/
+Week 1/collector/__pycache__/
+Week 2/collector/__pycache__/
+Week 2/analysis/*.pyc
+Week 2/collector/*.pyc
